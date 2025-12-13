@@ -1,4 +1,4 @@
-@import "../../styles/base/variable";
+@use "../../styles/base/variable" as *;
 .image-viewer-wrap {
   position: fixed;
   top: 0;

@@ -1,7 +1,7 @@
 /* autoprefixer grid: autoplace */
-@import "./base/normalize";
-@import "./base/variable";
-@import "./base/layout";
+@use "./base/normalize" as *;
+@use "./base/variable" as *;
+@use "./base/layout" as *;
 html,
 body {
   width: 100%;

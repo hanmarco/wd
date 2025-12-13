@@ -25,7 +25,7 @@ function MessageContent() {
             <span className="role">장남</span>
             <span className="name">상현</span>
 			<span className="phonecall">
-				<a href="tel:010-4129-3090"> 📞</a>
+          <a href="tel:010-4129-3090"><span role="img" aria-label="phone">📞</span></a>
 			</span>
           </div>
           <div className="dic">
@@ -34,7 +34,7 @@ function MessageContent() {
             <span className="role">장녀</span>
             <span className="name">채희</span>
 			<span className="phonecall">
-				<a href="tel:010-5063-2954"> 📞</a>
+          <a href="tel:010-5063-2954"><span role="img" aria-label="phone">📞</span></a>
 			</span>
           </div>
         </div>
