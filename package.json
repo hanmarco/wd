@@ -2,7 +2,6 @@
   "name": "sanghyeon-wedding",
   "version": "1.0.0",
   "private": true,
-  "homepage": "https://hanmarco.github.io/wd/",
   "dependencies": {
     "@babel/core": "7.9.0",
     "@svgr/webpack": "4.3.3",
