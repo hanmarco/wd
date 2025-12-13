@@ -1,0 +1,12 @@
+name = "sanghyeon-wedding-worker"
+# Set your Cloudflare account id here or provide CF_ACCOUNT_ID as an environment variable in Cloudflare
+account_id = ""
+compatibility_date = "2025-12-14"
+# If you want to deploy the build folder as a static site via Workers Sites, configure site.bucket
+# Make sure the build output directory is `build` (this repo's build script produces `build/`).
+workers_dev = false
+type = "javascript"
+
+[site]
+bucket = "./build"
+entry-point = "workers-site"
