@@ -42,7 +42,7 @@
     transition: all 0.3s ease;
     overflow: hidden;
     cursor: pointer;
-    @media screen and(max-width:$tablet) {
+    @media screen and (max-width: $tablet) {
       width: 40px;
       height: 48px;
       background-color: rgba(0, 0, 0, 0.5);
@@ -61,7 +61,7 @@
 
     &.btn-prev {
       left: 100px;
-      @media screen and(max-width:$tablet) {
+      @media screen and (max-width: $tablet) {
         left: 0;
         &::before {
           width: 20px;
@@ -75,7 +75,7 @@
     }
     &.btn-next {
       right: 100px;
-      @media screen and(max-width:$tablet) {
+      @media screen and (max-width: $tablet) {
         right: 0;
         &::before {
           width: 20px;

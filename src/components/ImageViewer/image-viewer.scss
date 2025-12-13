@@ -30,7 +30,7 @@
     left: 90px;
     text-align: left;
 
-    @media screen and(max-width:$tablet) {
+    @media screen and (max-width: $tablet) {
       left: 20px;
       bottom: 20px;
     }
@@ -40,7 +40,7 @@
       font-weight: 800;
       color: #ffffff;
       z-index: 10;
-      @media screen and(max-width:$tablet) {
+      @media screen and (max-width: $tablet) {
         font-size: 30px;
       }
     }
@@ -52,7 +52,7 @@
       opacity: 0.5;
       margin-top: 10px;
       z-index: 10;
-      @media screen and(max-width:$tablet) {
+      @media screen and (max-width: $tablet) {
         font-size: 13px;
         opacity: 1;
         margin-top: 4px;
@@ -94,7 +94,7 @@
     opacity: 0.5;
     background-image: linear-gradient(to bottom, #000000, rgba(0, 0, 0, 0));
     z-index: 5;
-    @media screen and(max-width:$tablet) {
+    @media screen and (max-width: $tablet) {
       height: 120px;
     }
   }
@@ -111,7 +111,7 @@
   position: absolute;
   left: 50%;
   top: 50%;
-  @media screen and(max-width:$tablet) {
+  @media screen and (max-width: $tablet) {
     display: flex;
     align-items: center;
     left: 0;
@@ -132,7 +132,7 @@
     max-width: 500px;
     margin: auto;
 
-    @media screen and(max-width:$tablet) {
+    @media screen and (max-width: $tablet) {
       height: auto;
       width: 100%;
     }
